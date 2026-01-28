@@ -1,0 +1,112 @@
+/* ESTILOS GENERALES */
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f2f2f2;
+}
+
+header {
+  background: steelblue;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* VISITED + HOVER (ENLACES) */
+nav {
+  background: #333;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 10px 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav a:visited {
+  color: rgb(224, 13, 13);  /*no va a funcionar por privacidad del usuario */
+}
+
+/* SECCIONES */
+section {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+}
+
+/* :hover */
+.cajahover {
+  background: lightgray;
+  padding: 20px;
+  text-align: center;
+  
+}
+
+.cajahover:hover {
+  background: darkgray;
+}
+
+/* :active */
+.botonactive {
+  padding: 10px 20px;
+  background: steelblue;
+  color: white;
+  cursor: pointer;
+
+  /*border: none;*/
+ 
+}
+
+.botonactive:active {
+  transform: scale(0.95);
+  background: darkblue;
+}
+
+/* :focus */
+input:focus {
+  outline: 2px solid steelblue; /*manera simplificada de dar formato al borde exterior de la caja del texto */
+}
+
+/* :checked */
+.etiquetachecked {
+  cursor: pointer;
+}
+
+.etiquetachecked input:checked {
+  outline: 2px solid rgb(255, 0, 0);
+}
+
+/* <span> INTERACTIVO */
+.span-interactivo {
+  background: #ffd166;
+  padding: 3px 6px;
+  cursor: pointer;
+  transition: background 0.3s; /* nueva propiedad pseudoclases*/
+}
+
+.span-interactivo:hover {
+  background: rgb(255, 0, 0);
+}
+
+/* MULTIMEDIA */
+audio {
+  margin: 10px;
+}
+
+video {
+  margin: 50px;
+}
+
+/* FOOTER */
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
